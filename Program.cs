@@ -13,11 +13,11 @@ namespace PalindromeApp
 
             if (checker.IsPalindrome(input))
             {
-                Console.WriteLine($"\"{input}\" adalah palindrome.");
+                Console.WriteLine($"\"{input}\" adalah Palindrome.");
             }
             else
             {
-                Console.WriteLine($"\"{input}\" bukan palindrome.");
+                Console.WriteLine($"\"{input}\" bukan Palindrome.");
             }
 
             // Console.WriteLine("Tekan sembarang tombol untuk keluar...");
