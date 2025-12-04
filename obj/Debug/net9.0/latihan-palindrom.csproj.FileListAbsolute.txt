@@ -1,0 +1,15 @@
+d:\Paradaya\latihan-palindrom\bin\Debug\net9.0\latihan-palindrom.exe
+D:\Paradaya\latihan-palindrom\bin\Debug\net9.0\latihan-palindrom.deps.json
+D:\Paradaya\latihan-palindrom\bin\Debug\net9.0\latihan-palindrom.runtimeconfig.json
+d:\Paradaya\latihan-palindrom\bin\Debug\net9.0\latihan-palindrom.dll
+d:\Paradaya\latihan-palindrom\bin\Debug\net9.0\latihan-palindrom.pdb
+d:\Paradaya\latihan-palindrom\obj\Debug\net9.0\latihan-palindrom.GeneratedMSBuildEditorConfig.editorconfig
+d:\Paradaya\latihan-palindrom\obj\Debug\net9.0\latihan-palindrom.AssemblyInfoInputs.cache
+d:\Paradaya\latihan-palindrom\obj\Debug\net9.0\latihan-palindrom.AssemblyInfo.cs
+d:\Paradaya\latihan-palindrom\obj\Debug\net9.0\latihan-palindrom.csproj.CoreCompileInputs.cache
+d:\Paradaya\latihan-palindrom\obj\Debug\net9.0\latihan-palindrom.sourcelink.json
+d:\Paradaya\latihan-palindrom\obj\Debug\net9.0\latihan-palindrom.dll
+d:\Paradaya\latihan-palindrom\obj\Debug\net9.0\refint\latihan-palindrom.dll
+d:\Paradaya\latihan-palindrom\obj\Debug\net9.0\latihan-palindrom.pdb
+D:\Paradaya\latihan-palindrom\obj\Debug\net9.0\latihan-palindrom.genruntimeconfig.cache
+D:\Paradaya\latihan-palindrom\obj\Debug\net9.0\ref\latihan-palindrom.dll
